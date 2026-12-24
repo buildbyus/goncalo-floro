@@ -1,17 +1,37 @@
 {
   "publicar": true,
   "nome": "Reaction Kingdom",
-  "descricao": "Jogo medieval de reflexos: dez rondas, duas regras e um relógio que não para.",
-  "tags": ["jogo", "web", "multijogador", "medieval"],
+  "descricao": {
+    "pt": "Jogo medieval de reflexos: dez rondas, duas regras e um relógio que não para.",
+    "en": "A medieval reflex game: ten rounds, two rules and a clock that never stops."
+  },
+  "tags": [
+    "jogo",
+    "web",
+    "multijogador",
+    "medieval"
+  ],
   "cor": "#1f4a4f",
   "padrao": "xadrez",
   "letra": "serifa",
   "capa": "capa.png",
   "links": [
-    { "texto": "Jogar", "url": "https://reaction-kingdom.netlify.app" }
+    {
+      "texto": {
+        "pt": "Jogar",
+        "en": "Play"
+      },
+      "url": "https://reaction-kingdom.netlify.app"
+    }
   ],
   "repositorio": "goncalo-floro/reaction_kingdom",
   "pessoas": [
-    { "github": "goncalo-floro", "papel": "Criador" }
+    {
+      "github": "goncalo-floro",
+      "papel": {
+        "pt": "Criador",
+        "en": "Creator"
+      }
+    }
   ]
 }

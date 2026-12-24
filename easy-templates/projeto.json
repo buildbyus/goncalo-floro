@@ -1,17 +1,43 @@
 {
   "publicar": true,
   "nome": "Easy Templates",
-  "descricao": "Cria a estrutura de pastas de um projeto a partir de um template.",
-  "tags": ["ferramenta", "web", "windows", "python"],
+  "descricao": {
+    "pt": "Cria a estrutura de pastas de um projeto a partir de um template.",
+    "en": "Creates a project's folder structure from a template."
+  },
+  "tags": [
+    "ferramenta",
+    "web",
+    "windows",
+    "python"
+  ],
   "cor": "#1f4d45",
   "padrao": "riscas",
   "capa": "capa.png",
   "links": [
-    { "texto": "Experimentar", "url": "https://goncalo-floro.github.io/easy_templates/" },
-    { "texto": "Descarregar", "url": "https://github.com/goncalo-floro/easy_templates/releases" }
+    {
+      "texto": {
+        "pt": "Experimentar",
+        "en": "Try it"
+      },
+      "url": "https://goncalo-floro.github.io/easy_templates/"
+    },
+    {
+      "texto": {
+        "pt": "Descarregar",
+        "en": "Download"
+      },
+      "url": "https://github.com/goncalo-floro/easy_templates/releases"
+    }
   ],
   "repositorio": "goncalo-floro/easy_templates",
   "pessoas": [
-    { "github": "goncalo-floro", "papel": "Criador" }
+    {
+      "github": "goncalo-floro",
+      "papel": {
+        "pt": "Criador",
+        "en": "Creator"
+      }
+    }
   ]
 }
