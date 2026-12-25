@@ -13,3 +13,5 @@ Aparecem personagens com cores trocadas, e tens de descobrir qual é a resposta 
 ## Subir no rank
 
 Começas como Aldeão, com 0 pontos. Passas por Escudeiro, Cavaleiro, Barão, Duque e Rei, e quem chega aos 1000 é **Grandmaster**. Se ninguém aparecer num minuto, jogas contra um bot.
+
+O jogo aparece na tua língua: português, inglês, espanhol, francês ou alemão.

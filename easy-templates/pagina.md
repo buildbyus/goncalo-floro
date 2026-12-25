@@ -8,6 +8,18 @@ Sempre as mesmas pastas de cada vez que começas um projeto? Escolhes um templat
 - **Template Creator:** montas os teus próprios templates.
 - **Detetar parecidos:** junta os projetos que já tens com a mesma organização e propõe um template.
 
+## Também no terminal
+
+O comando `easytp` faz tudo o que a aplicação faz, sem abrir nada. Precisa de Python.
+
+```
+easytp new website "O meu site"
+easytp list
+easytp help
+```
+
+`easytp new` sozinho pergunta tudo passo a passo, e `easytp help` explica cada comando com exemplos. As instruções para instalar estão no [GitHub](https://github.com/goncalo-floro/easy_templates#no-terminal-com-o-comando-easytp).
+
 ## Onde corre
 
-No browser, como aplicação de Windows ou com Python em Windows, macOS e Linux.
+No browser, no terminal, como aplicação de Windows ou com Python em Windows, macOS e Linux. O site aparece na tua língua: português, inglês, espanhol, francês ou alemão.

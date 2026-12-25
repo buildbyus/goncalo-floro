@@ -2,8 +2,8 @@
   "publicar": true,
   "nome": "Easy Templates",
   "descricao": {
-    "pt": "Cria a estrutura de pastas de um projeto a partir de um template.",
-    "en": "Creates a project's folder structure from a template."
+    "pt": "Cria a estrutura de pastas de um projeto a partir de um template, no browser ou no terminal.",
+    "en": "Creates a project's folder structure from a template, in the browser or the terminal."
   },
   "tags": [
     "ferramenta",

@@ -14,4 +14,4 @@ Characters show up with swapped colours, and you have to work out the right answ
 
 You start as a Villager, with 0 points. You move up through Squire, Knight, Baron, Duke and King, and whoever reaches 1000 is a **Grandmaster**. If nobody shows up within a minute, you play against a bot.
 
-The game itself is in Portuguese.
+The game shows up in your language: English, Portuguese, Spanish, French or German.
