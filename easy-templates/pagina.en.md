@@ -18,7 +18,7 @@ easytp list
 easytp help
 ```
 
-`easytp new` on its own asks everything step by step, and `easytp help` explains each command with examples. Installation instructions are on [GitHub](https://github.com/goncalo-floro/easy_templates#no-terminal-com-o-comando-easytp).
+`easytp new` on its own asks everything step by step, and `easytp help` explains each command with examples. Installation instructions are on [GitHub](https://github.com/goncalo-floro/easy_templates#no-terminal).
 
 ## Where it runs
 

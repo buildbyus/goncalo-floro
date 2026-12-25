@@ -1,5 +1,5 @@
 # Gonçalo Floro no Build By Us
 
-Os projetos desta pasta aparecem em https://buildbyus.github.io/pessoas/goncalo-floro/
+Os meus projetos, uma pasta cada um: [ver no site](https://buildbyus.github.io/people/goncalo-floro/).
 
-As instruções estão no [modelo](https://github.com/buildbyus/modelo).
+Como se faz: [guia](https://github.com/buildbyus/modelo/blob/main/README.pt.md).
