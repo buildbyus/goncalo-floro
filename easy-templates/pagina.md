@@ -22,4 +22,4 @@ easytp help
 
 ## Onde corre
 
-No browser, no terminal, como aplicação de Windows ou com Python em Windows, macOS e Linux. O site aparece na tua língua: português, inglês, espanhol, francês ou alemão.
+No browser, no terminal, como aplicação de Windows ou com Python em Windows, macOS e Linux. Aparece na tua língua: português, inglês, espanhol, francês ou alemão. O comando do terminal fala português e inglês.
