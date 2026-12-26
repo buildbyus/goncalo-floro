@@ -2,8 +2,8 @@
   "publicar": true,
   "nome": "Platformer",
   "descricao": {
-    "pt": "Faz o teu jogo de plataformas no browser e exporta-o para Godot, Pygame ou Web.",
-    "en": "Make your own platform game in the browser and export it to Godot, Pygame or the web."
+    "pt": "Faz o teu jogo de plataformas no browser e leva-o já pronto a jogar, ou para Godot ou Pygame.",
+    "en": "Make your own platform game in the browser and take it ready to play, or to Godot or Pygame."
   },
   "tags": [
     "extensão",
