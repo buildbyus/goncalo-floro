@@ -8,6 +8,13 @@ Sempre as mesmas pastas de cada vez que começas um projeto? Escolhes um templat
 - **Template Creator:** montas os teus próprios templates.
 - **Detetar parecidos:** junta os projetos que já tens com a mesma organização e propõe um template.
 
+![Criar um template](criar.png)
+![As ferramentas](ferramentas.png)
+
+## Ferramentas
+
+Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito. A primeira é o [Platformer](https://buildbyus.github.io/p/goncalo-floro/platformer/), para jogos de plataformas em Godot. Também podes fazer a tua, a partir de um [modelo](https://github.com/goncalo-floro/easytp-tool-template).
+
 ## Também no terminal
 
 O comando `easytp` faz tudo o que a aplicação faz, sem abrir nada. Precisa de Python.
@@ -15,6 +22,7 @@ O comando `easytp` faz tudo o que a aplicação faz, sem abrir nada. Precisa de 
 ```
 easytp new website "O meu site"
 easytp list
+easytp update
 easytp help
 ```
 
@@ -23,3 +31,5 @@ easytp help
 ## Onde corre
 
 No browser, no terminal, como aplicação de Windows ou com Python em Windows, macOS e Linux. Aparece na tua língua: português, inglês, espanhol, francês ou alemão. O comando do terminal fala português e inglês.
+
+**Procurar atualizações**, no fundo da app, trata da aplicação e das ferramentas.

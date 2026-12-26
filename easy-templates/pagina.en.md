@@ -8,6 +8,13 @@ The same folders every time you start a project? Pick a template, give it a name
 - **Template Creator:** build your own templates.
 - **Find similar:** groups the projects you already have with the same structure and suggests a template.
 
+![Creating a template](criar.png)
+![The tools](ferramentas.png)
+
+## Tools
+
+Each tool has its own interface and creates one kind of ready-made project. The first is [Platformer](https://buildbyus.github.io/p/goncalo-floro/platformer/), for platform games in Godot. You can also make your own from a [template](https://github.com/goncalo-floro/easytp-tool-template).
+
 ## In the terminal too
 
 The `easytp` command does everything the app does, without opening anything. It needs Python.
@@ -15,6 +22,7 @@ The `easytp` command does everything the app does, without opening anything. It 
 ```
 easytp new website "My site"
 easytp list
+easytp update
 easytp help
 ```
 
@@ -23,3 +31,5 @@ easytp help
 ## Where it runs
 
 In the browser, in the terminal, as a Windows app, or with Python on Windows, macOS and Linux. It shows up in your language: English, Portuguese, Spanish, French or German. The terminal command speaks English and Portuguese.
+
+**Check for updates**, at the bottom of the app, takes care of the app and the tools.
