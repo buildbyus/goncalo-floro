@@ -1,4 +1,4 @@
-Queres fazer um jogo de plataformas, mas não queres começar do zero? Desenhas os níveis, escolhes o que cada personagem faz e experimentas logo ali. No fim levas um projeto do Godot que é teu.
+Queres fazer um jogo de plataformas, mas não queres começar do zero? Desenhas os níveis, escolhes o que cada personagem faz e experimentas logo ali. No fim exportas o teu jogo para Godot, Pygame ou Web.
 
 ![O jogo de exemplo a ser jogado](jogo.gif)
 
@@ -15,10 +15,14 @@ Queres fazer um jogo de plataformas, mas não queres começar do zero? Desenhas 
 
 ## Com os teus desenhos e sons
 
-Arrastas os ficheiros para a página. Não saem do teu computador, e só são copiados para o projeto quando o crias.
+Arrastas os ficheiros para a página. Não saem do teu computador, e só são copiados para o jogo quando o exportas.
 
-## Continuar no Godot
+## Exportar
 
-O projeto vem organizado, com o código em `src` e as imagens e os sons em `assets`. Abre no Godot 4.3 ou mais recente, e podes acrescentar o que quiseres.
+- **Godot:** um projeto com cenas e código, para continuares no editor. Abre no Godot 4.3 ou mais recente.
+- **Pygame:** o jogo todo em Python, com os níveis e as personagens em ficheiros simples de mudar.
+- **Web:** uma página pronta a jogar, que podes pôr no itch.io ou no GitHub Pages.
+
+Em Godot e em Pygame, o código vem em `src`, e as imagens e os sons em `assets`.
 
 O editor foi pensado para o computador. Também se instala no Easy Templates.

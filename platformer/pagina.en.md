@@ -1,4 +1,4 @@
-Want to make a platform game without starting from scratch? You draw the levels, choose what each character does and try it right there. At the end you take home a Godot project that is yours.
+Want to make a platform game without starting from scratch? You draw the levels, choose what each character does and try it right there. At the end you export your game to Godot, Pygame or the web.
 
 ![The example game being played](jogo.gif)
 
@@ -15,10 +15,14 @@ Want to make a platform game without starting from scratch? You draw the levels,
 
 ## With your own art and sounds
 
-Drag your files onto the page. They never leave your computer, and are only copied into the project when you create it.
+Drag your files onto the page. They never leave your computer, and are only copied into the game when you export it.
 
-## Carry on in Godot
+## Export
 
-The project comes organised, with the code in `src` and the images and sounds in `assets`. It opens in Godot 4.3 or newer, and you can add whatever you like.
+- **Godot:** a project with scenes and code, to carry on in the editor. It opens in Godot 4.3 or newer.
+- **Pygame:** the whole game in Python, with the levels and characters in files that are easy to change.
+- **Web:** a page that is ready to play, which you can put on itch.io or GitHub Pages.
+
+In Godot and Pygame, the code comes in `src`, and the images and sounds in `assets`.
 
 The editor is made for computers. You can also install it in Easy Templates.
