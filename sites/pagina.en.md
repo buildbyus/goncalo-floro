@@ -1,0 +1,30 @@
+Need a website and don't want to start from scratch? Choose an example, write your own words and see the result right away. At the end you take a project of your own, ready to publish for free on GitHub Pages.
+
+![Writing on one side, with the site changing on the other](interface.png)
+
+## What you can do
+
+- **Portfolio or CV, project, game or event:** each one comes with an example to replace with yours.
+- **Eleven blocks:** images, videos, dates, questions, contacts and more. Drag them to change the order.
+- **Several languages:** the site opens in the visitor's, and the tool tells you what is left to translate.
+- **Six styles and your own colors:** they adjust themselves so text is always readable.
+- **Visit counter:** only if you want it, with no account.
+
+Dark mode and phones are already taken care of.
+
+![The six styles](estilos.png)
+
+## Take your site
+
+The page is the same in all of them. You choose what is behind it:
+
+- **Plain HTML:** opens with a double click and needs nothing.
+- **React, Vue or Astro:** for carrying on with code. You need Node.js 24.
+
+![Choosing how to take the site, with what each one needs](exportar.png)
+
+## With help from an AI
+
+The whole site is one short file. An AI writes it, and one command does the rest. You can also add it to Claude as a plugin.
+
+The images you use never leave your computer. You can also install it in Easy Templates.

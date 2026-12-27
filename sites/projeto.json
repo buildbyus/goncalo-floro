@@ -1,0 +1,46 @@
+{
+  "publicar": true,
+  "nome": "Sites",
+  "descricao": {
+    "pt": "Faz o teu site em várias línguas no browser e leva-o para HTML, React, Vue ou Astro.",
+    "en": "Make your own website in several languages in the browser and take it to HTML, React, Vue or Astro."
+  },
+  "tags": [
+    "extensão",
+    "ferramenta",
+    "web",
+    "react",
+    "vue",
+    "astro"
+  ],
+  "cor": "#0b6e63",
+  "padrao": "bolinhas",
+  "letra": "redonda",
+  "capa": "capa.png",
+  "links": [
+    {
+      "texto": {
+        "pt": "Experimentar",
+        "en": "Try it"
+      },
+      "url": "https://goncalo-floro.github.io/easytp-sites/"
+    },
+    {
+      "texto": {
+        "pt": "Easy Templates",
+        "en": "Easy Templates"
+      },
+      "url": "https://buildbyus.github.io/p/goncalo-floro/easy-templates/"
+    }
+  ],
+  "repositorio": "goncalo-floro/easytp-sites",
+  "pessoas": [
+    {
+      "github": "goncalo-floro",
+      "papel": {
+        "pt": "Criador",
+        "en": "Creator"
+      }
+    }
+  ]
+}
