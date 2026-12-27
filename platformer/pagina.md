@@ -5,17 +5,23 @@ Queres fazer um jogo de plataformas, mas não queres começar do zero? Desenhas 
 ## O que podes mudar
 
 - **Personagem:** as imagens, a altura do salto, salto duplo, saltar nas paredes e os golpes, frame a frame.
-- **Inimigos:** andam, voam, ficam parados ou perseguem-te, com ataques próprios.
+- **Inimigos:** andam, voam, ficam parados ou perseguem-te, com ataques próprios. Qualquer um pode ser um boss, com barra de vida e fases.
 - **Mundo:** plataformas que se mexem e armadilhas que magoam, atordoam, prendem ou te deixam lento.
-- **Níveis:** quantos quiseres, com gravidade, vento e gelo à tua escolha, e saídas para qualquer outro.
+- **Níveis:** quantos quiseres, com gravidade, vento e gelo à tua escolha, saídas para qualquer outro e pontos de controlo. O jogo guarda-se sozinho.
 - **Ecrãs e sons:** o menu, as opções, a pausa, a música e o volume.
+
+![O boss do jogo de exemplo](boss.png)
 
 ![O editor de níveis](niveis.png)
 ![Um golpe, com a zona onde acerta](movimento.png)
 
+## Nunca usaste isto?
+
+Na primeira vez que abres cada aba, um mini tutorial mostra o que lá está. Desliga-se quando quiseres.
+
 ## Com os teus desenhos e sons
 
-Arrastas os ficheiros para a página. Não saem do teu computador, e só são copiados para o jogo quando o exportas.
+Arrastas os ficheiros para a página. Não saem do teu computador, e só são copiados para o jogo quando o exportas. Dá para pixel art e para desenhos suaves.
 
 ## Exportar
 
@@ -24,5 +30,9 @@ Escolhes o que levas e para que plataformas, uma ou várias:
 - **Já pronto a jogar:** um `.exe` para Windows, ou uma página para o itch.io ou o GitHub Pages. No telemóvel aparecem botões no ecrã.
 - **Godot:** um projeto com cenas e código, já preparado para Windows, Linux, Mac, browser e Android.
 - **Pygame:** o jogo todo em Python, com os níveis e as personagens em ficheiros simples de mudar.
+
+## Com a ajuda de uma IA
+
+Descreves o jogo num ficheiro pequeno, e um comando faz o projeto inteiro. Cada projeto traz também um guia para a IA continuar a partir dali. Está tudo explicado no repositório.
 
 O editor foi pensado para o computador. Também se instala no Easy Templates.
