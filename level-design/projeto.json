@@ -1,5 +1,5 @@
 {
-  "publicar": false,
+  "publicar": true,
   "nome": "Level Design",
   "descricao": {
     "pt": "Desenhas um nível num papel, tiras uma fotografia, e cada coisa fica separada e com nome.",
