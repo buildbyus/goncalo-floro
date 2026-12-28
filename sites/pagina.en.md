@@ -9,6 +9,7 @@ Need a website and don't want to start from scratch? Choose an example, write yo
 - **Several languages:** the site opens in the visitor's, and the tool tells you what is left to translate.
 - **Six styles and your own colors:** they adjust themselves so text is always readable.
 - **Visit counter:** only if you want it, with no account.
+- **Motion:** blocks come in with an animation, and you can scatter shapes that float, spin or can be thrown by visitors.
 
 Dark mode and phones are already taken care of.
 

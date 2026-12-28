@@ -9,6 +9,7 @@ Precisas de um site e não queres começar do zero? Escolhes um exemplo, escreve
 - **Várias línguas:** o site abre na de quem o visita, e a ferramenta diz-te o que falta traduzir.
 - **Seis estilos e as tuas cores:** acertam-se sozinhas para o texto se ler sempre.
 - **Contador de visitas:** só se quiseres, e sem criar conta.
+- **Movimento:** os blocos aparecem com animação, e podes espalhar formas que flutuam, rodam ou se deixam atirar por quem visita.
 
 O modo escuro e o telemóvel já vêm tratados.
 
