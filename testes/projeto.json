@@ -1,0 +1,38 @@
+{
+  "publicar": true,
+  "nome": "Testes",
+  "descricao": {
+    "pt": "Testa o teu site sozinho, a partir de uma lista curta, e diz em poucas linhas o que falhou.",
+    "en": "Test your website by itself, from a short list, and hear what failed in a few lines."
+  },
+  "tags": [
+    "extensão",
+    "ferramenta",
+    "web",
+    "testes"
+  ],
+  "cor": "#102a33",
+  "padrao": "bolinhas",
+  "letra": "redonda",
+  "capa": "capa.png",
+  "links": [
+    {
+      "texto": {
+        "pt": "Experimentar",
+        "en": "Try it"
+      },
+      "url": "https://goncalo-floro.github.io/easytp-tests/"
+    }
+  ],
+  "repositorio": "goncalo-floro/easytp-tests",
+  "pessoas": [
+    {
+      "github": "goncalo-floro",
+      "papel": {
+        "pt": "Criador",
+        "en": "Creator"
+      }
+    }
+  ],
+  "parte_de": "easy-templates"
+}
