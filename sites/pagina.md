@@ -26,6 +26,6 @@ A página sai igual em todos. Escolhes o que está por trás:
 
 ## Com a ajuda de uma IA
 
-O site inteiro é um ficheiro curto. Uma IA escreve-o, e um comando faz o resto. No Claude, também se junta como plugin.
+O site inteiro é um ficheiro curto. Uma IA escreve-o, e um comando faz o resto. No Claude, instala o [plugin](https://claude.ai/customize/plugins/id/c4c1d2b2-914c-4527-be76-0c4a9a26fb6d%40anthropic-plugin-directory?via=directory) e pede em conversa.
 
 As imagens que usas não saem do teu computador. Também se instala no Easy Templates.

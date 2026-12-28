@@ -35,6 +35,6 @@ Escolhes o que levas e para que plataformas, uma ou várias:
 
 ## Com a ajuda de uma IA
 
-Descreves o jogo num ficheiro pequeno, e um comando faz o projeto inteiro. Cada projeto traz também um guia para a IA continuar a partir dali. Está tudo explicado no repositório.
+Descreves o jogo num ficheiro pequeno, e um comando faz o projeto inteiro. Cada projeto traz também um guia para a IA continuar a partir dali. Está tudo explicado no repositório. No Claude, instala o [plugin](https://claude.ai/customize/plugins/id/35d8e358-7fca-4007-9054-a715f9166ed2%40anthropic-plugin-directory?via=directory) e pede em conversa.
 
 O editor foi pensado para o computador. Também se instala no Easy Templates.

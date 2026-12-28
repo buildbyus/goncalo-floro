@@ -24,6 +24,13 @@
         "en": "Try it"
       },
       "url": "https://goncalo-floro.github.io/easytp-sites/"
+    },
+    {
+      "texto": {
+        "pt": "Instalar no Claude",
+        "en": "Install in Claude"
+      },
+      "url": "https://claude.ai/customize/plugins/id/c4c1d2b2-914c-4527-be76-0c4a9a26fb6d%40anthropic-plugin-directory?via=directory"
     }
   ],
   "repositorio": "goncalo-floro/easytp-sites",

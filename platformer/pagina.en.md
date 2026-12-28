@@ -35,6 +35,6 @@ You choose what to take and for which platforms, one or several:
 
 ## With help from an AI
 
-You describe the game in a small file, and one command makes the whole project. Each project also includes a guide so the AI can carry on from there. It is all explained in the repository.
+You describe the game in a small file, and one command makes the whole project. Each project also includes a guide so the AI can carry on from there. It is all explained in the repository. In Claude, install the [plugin](https://claude.ai/customize/plugins/id/35d8e358-7fca-4007-9054-a715f9166ed2%40anthropic-plugin-directory?via=directory) and just ask in the chat.
 
 The editor is made for computers. You can also install it in Easy Templates.

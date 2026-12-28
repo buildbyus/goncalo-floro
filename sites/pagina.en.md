@@ -26,6 +26,6 @@ The page is the same in all of them. You choose what is behind it:
 
 ## With help from an AI
 
-The whole site is one short file. An AI writes it, and one command does the rest. You can also add it to Claude as a plugin.
+The whole site is one short file. An AI writes it, and one command does the rest. In Claude, install the [plugin](https://claude.ai/customize/plugins/id/c4c1d2b2-914c-4527-be76-0c4a9a26fb6d%40anthropic-plugin-directory?via=directory) and just ask in the chat.
 
 The images you use never leave your computer. You can also install it in Easy Templates.

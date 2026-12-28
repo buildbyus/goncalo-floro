@@ -24,6 +24,13 @@
         "en": "Try it"
       },
       "url": "https://goncalo-floro.github.io/easytp-platformer/"
+    },
+    {
+      "texto": {
+        "pt": "Instalar no Claude",
+        "en": "Install in Claude"
+      },
+      "url": "https://claude.ai/customize/plugins/id/35d8e358-7fca-4007-9054-a715f9166ed2%40anthropic-plugin-directory?via=directory"
     }
   ],
   "repositorio": "goncalo-floro/easytp-platformer",
