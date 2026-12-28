@@ -9,11 +9,10 @@ Sempre as mesmas pastas de cada vez que começas um projeto? Escolhes um templat
 - **Detetar parecidos:** junta os projetos que já tens com a mesma organização e propõe um template.
 
 ![Criar um template](criar.png)
-![As ferramentas](ferramentas.png)
 
 ## Ferramentas
 
-Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito. Já há duas: o [Platformer](https://buildbyus.github.io/p/goncalo-floro/platformer/), para jogos de plataformas, e o [Sites](https://buildbyus.github.io/p/goncalo-floro/sites/), para sites. Também podes fazer a tua, a partir de um [modelo](https://github.com/goncalo-floro/easytp-tool-template).
+Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito. Também podes fazer a tua, a partir de um [modelo](https://github.com/goncalo-floro/easytp-tool-template).
 
 ## Também no terminal
 

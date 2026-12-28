@@ -9,11 +9,10 @@ The same folders every time you start a project? Pick a template, give it a name
 - **Find similar:** groups the projects you already have with the same structure and suggests a template.
 
 ![Creating a template](criar.png)
-![The tools](ferramentas.png)
 
 ## Tools
 
-Each tool has its own interface and creates one kind of ready-made project. There are two so far: [Platformer](https://buildbyus.github.io/p/goncalo-floro/platformer/), for platform games, and [Sites](https://buildbyus.github.io/p/goncalo-floro/sites/), for websites. You can also make your own from a [template](https://github.com/goncalo-floro/easytp-tool-template).
+Each tool has its own interface and creates one kind of ready-made project. You can also make your own from a [template](https://github.com/goncalo-floro/easytp-tool-template).
 
 ## In the terminal too
 

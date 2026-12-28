@@ -11,7 +11,7 @@
     "windows",
     "python"
   ],
-  "cor": "#1f4d45",
+  "cor": "#3a1d8f",
   "padrao": "riscas",
   "capa": "capa.png",
   "links": [
@@ -28,13 +28,6 @@
         "en": "Download"
       },
       "url": "https://github.com/goncalo-floro/easy_templates/releases"
-    },
-    {
-      "texto": {
-        "pt": "Platformer",
-        "en": "Platformer"
-      },
-      "url": "https://buildbyus.github.io/p/goncalo-floro/platformer/"
     }
   ],
   "repositorio": "goncalo-floro/easy_templates",

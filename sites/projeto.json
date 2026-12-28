@@ -24,13 +24,6 @@
         "en": "Try it"
       },
       "url": "https://goncalo-floro.github.io/easytp-sites/"
-    },
-    {
-      "texto": {
-        "pt": "Easy Templates",
-        "en": "Easy Templates"
-      },
-      "url": "https://buildbyus.github.io/p/goncalo-floro/easy-templates/"
     }
   ],
   "repositorio": "goncalo-floro/easytp-sites",
@@ -42,5 +35,6 @@
         "en": "Creator"
       }
     }
-  ]
+  ],
+  "parte_de": "easy-templates"
 }
