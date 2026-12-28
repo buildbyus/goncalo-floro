@@ -13,7 +13,7 @@ Sempre as mesmas pastas de cada vez que começas um projeto? Escolhes um templat
 
 ## Ferramentas
 
-Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito. A primeira é o [Platformer](https://buildbyus.github.io/p/goncalo-floro/platformer/), para jogos de plataformas em Godot. Também podes fazer a tua, a partir de um [modelo](https://github.com/goncalo-floro/easytp-tool-template).
+Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito. Já há duas: o [Platformer](https://buildbyus.github.io/p/goncalo-floro/platformer/), para jogos de plataformas, e o [Sites](https://buildbyus.github.io/p/goncalo-floro/sites/), para sites. Também podes fazer a tua, a partir de um [modelo](https://github.com/goncalo-floro/easytp-tool-template).
 
 ## Também no terminal
 

@@ -13,6 +13,7 @@ Need a website and don't want to start from scratch? Choose an example, write yo
 Dark mode and phones are already taken care of.
 
 ![The six styles](estilos.png)
+![Shuffling the site's colors](cores.png)
 
 ## Take your site
 

@@ -8,10 +8,12 @@ Queres fazer um jogo de plataformas, mas não queres começar do zero? Desenhas 
 - **Inimigos:** andam, voam, ficam parados ou perseguem-te, com ataques próprios. Qualquer um pode ser um boss, com barra de vida e fases.
 - **Mundo:** plataformas que se mexem e armadilhas que magoam, atordoam, prendem ou te deixam lento.
 - **Níveis:** quantos quiseres, com gravidade, vento e gelo à tua escolha, saídas para qualquer outro e pontos de controlo. O jogo guarda-se sozinho.
+- **Partículas:** poeira, brilhos, neve, vento... Mudas as cores e o voo, e escolhes quando aparecem.
 - **Ecrãs e sons:** o menu, as opções, a pausa, a música e o volume.
 
 ![O boss do jogo de exemplo](boss.png)
 
+![A aba das partículas](particulas.png)
 ![O editor de níveis](niveis.png)
 ![Um golpe, com a zona onde acerta](movimento.png)
 

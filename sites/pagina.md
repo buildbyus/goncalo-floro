@@ -13,6 +13,7 @@ Precisas de um site e não queres começar do zero? Escolhes um exemplo, escreve
 O modo escuro e o telemóvel já vêm tratados.
 
 ![Os seis estilos](estilos.png)
+![Baralhar as cores do site](cores.png)
 
 ## Levar o site
 

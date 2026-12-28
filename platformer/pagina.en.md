@@ -8,10 +8,12 @@ Want to make a platform game without starting from scratch? You draw the levels,
 - **Enemies:** they walk, fly, stand still or chase you, with attacks of their own. Any of them can be a boss, with a health bar and phases.
 - **World:** moving platforms, and traps that hurt, stun, root or slow you.
 - **Levels:** as many as you want, with the gravity, wind and ice you choose, exits to any other level, and checkpoints. The game saves itself.
+- **Particles:** dust, sparkles, snow, wind... You change the colors and how they fly, and choose when they appear.
 - **Screens and sounds:** the menu, options, pause, music and volume.
 
 ![The boss in the example game](boss.png)
 
+![The particles tab](particulas.png)
 ![The level editor](niveis.png)
 ![An attack, with the area where it hits](movimento.png)
 
