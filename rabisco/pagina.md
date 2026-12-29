@@ -1,6 +1,7 @@
-Desenhas um nível num papel ou no computador e escreves o nome ao lado de cada coisa. A ferramenta separa tudo, lê os nomes e faz o mapa.
+Desenhas um nível, uma página ou outra coisa qualquer, num papel ou no computador, e escreves o nome ao lado de cada coisa. O Rabisco separa tudo, lê os nomes e faz uma lista e um mapa.
 
-![A ferramenta com um desenho aberto](editor.png)
+![Um nível desenhado num papel](editor.png)
+![O esboço de um site](site.png)
 
 ## O que podes fazer
 

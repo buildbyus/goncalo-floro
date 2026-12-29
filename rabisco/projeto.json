@@ -1,15 +1,16 @@
 {
   "publicar": true,
-  "nome": "Level Design",
+  "nome": "Rabisco",
   "descricao": {
-    "pt": "Desenhas um nível num papel, tiras uma fotografia, e cada coisa fica separada e com nome.",
-    "en": "Draw a level on paper, take a photo, and each thing comes out separated and named."
+    "pt": "Desenhas num papel, tiras uma fotografia, e cada coisa fica separada e com nome. Serve para jogos, sites e o que quiseres.",
+    "en": "Draw on paper, take a photo, and each thing comes out separated and named. For games, websites or anything else."
   },
   "tags": [
     "extensão",
     "ferramenta",
+    "desenho",
     "jogo",
-    "desenho"
+    "web"
   ],
   "cor": "#27323c",
   "padrao": "bolinhas",

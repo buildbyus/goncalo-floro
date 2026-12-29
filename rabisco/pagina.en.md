@@ -1,6 +1,7 @@
-Draw a level on paper or on the computer and write the name next to each thing. The tool separates everything, reads the names and makes the map.
+Draw a level, a web page or anything else, on paper or on the computer, and write the name next to each thing. Rabisco (Scribble in English) separates everything, reads the names and makes a list and a map.
 
-![The tool with a drawing open](editor.png)
+![A level drawn on paper](editor.png)
+![A sketch of a website](site.png)
 
 ## What you can do
 
