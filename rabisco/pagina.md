@@ -9,6 +9,7 @@ Desenhas um nível, uma página ou outra coisa qualquer, num papel ou no computa
 - **Corrigir num toque:** o que não ficou bem lido, escreves tu.
 - **Levar o resultado:** uma lista curta, um mapa em letras, e cada coisa recortada numa imagem sem fundo.
 - **Fazer um nível a sério:** no Platformer, o desenho passa logo a um nível que se joga.
+- **Fazer um site:** no Sites, as caixas passam a uma página, com os textos que escreveste.
 
 A imagem não sai do teu computador.
 

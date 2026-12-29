@@ -12,8 +12,8 @@
     "jogo",
     "web"
   ],
-  "cor": "#27323c",
-  "padrao": "bolinhas",
+  "cor": "#2541c4",
+  "padrao": "xadrez",
   "letra": "redonda",
   "capa": "capa.png",
   "links": [

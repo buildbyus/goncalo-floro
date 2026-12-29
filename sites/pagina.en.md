@@ -4,6 +4,7 @@ Need a website and don't want to start from scratch? Choose an example, write yo
 
 ## What you can do
 
+- **Start from a drawing:** draw the boxes on paper, write what each one is and take a photo. Out comes a website, ready to finish.
 - **Portfolio or CV, project, game or event:** each one comes with an example to replace with yours.
 - **Eleven blocks:** images, videos, dates, questions, contacts and more. Drag them to change the order.
 - **Several languages:** the site opens in the visitor's, and the tool tells you what is left to translate.
@@ -12,6 +13,8 @@ Need a website and don't want to start from scratch? Choose an example, write yo
 - **Motion:** blocks come in with an animation, and you can scatter shapes that float, spin or can be thrown by visitors.
 
 Dark mode and phones are already taken care of.
+
+![A drawing on paper, and the website that came out of it](desenho.png)
 
 ![The six styles](estilos.png)
 ![Shuffling the site's colors](cores.png)

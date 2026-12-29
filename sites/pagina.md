@@ -4,6 +4,7 @@ Precisas de um site e não queres começar do zero? Escolhes um exemplo, escreve
 
 ## O que podes fazer
 
+- **Começar por um desenho:** desenhas as caixas num papel, escreves o que é cada uma e tiras uma fotografia. Sai um site, pronto a acabar.
 - **Portfólio ou CV, projeto, jogo ou evento:** cada um já traz um exemplo para trocares pelo teu.
 - **Onze blocos:** imagens, vídeos, datas, perguntas, contactos e outros. Arrastas para mudar a ordem.
 - **Várias línguas:** o site abre na de quem o visita, e a ferramenta diz-te o que falta traduzir.
@@ -12,6 +13,8 @@ Precisas de um site e não queres começar do zero? Escolhes um exemplo, escreve
 - **Movimento:** os blocos aparecem com animação, e podes espalhar formas que flutuam, rodam ou se deixam atirar por quem visita.
 
 O modo escuro e o telemóvel já vêm tratados.
+
+![Um desenho num papel, e o site que saiu dele](desenho.png)
 
 ![Os seis estilos](estilos.png)
 ![Baralhar as cores do site](cores.png)

@@ -9,6 +9,7 @@ Draw a level, a web page or anything else, on paper or on the computer, and writ
 - **Fix it with a tap:** whatever was misread, you type yourself.
 - **Take the result with you:** a short list, a map made of letters, and each thing cut out as an image with no background.
 - **Make a real level:** in Platformer, the drawing turns straight into a level you can play.
+- **Make a website:** in Sites, the boxes turn into a page, with the texts you wrote.
 
 The picture never leaves your computer.
 
