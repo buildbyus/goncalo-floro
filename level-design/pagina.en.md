@@ -1,5 +1,7 @@
 Draw a level on paper or on the computer and write the name next to each thing. The tool separates everything, reads the names and makes the map.
 
+![The tool with a drawing open](editor.png)
+
 ## What you can do
 
 - **Write each name just once:** put "coin" next to one, and all the similar ones become coins.

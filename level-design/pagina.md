@@ -1,5 +1,7 @@
 Desenhas um nível num papel ou no computador e escreves o nome ao lado de cada coisa. A ferramenta separa tudo, lê os nomes e faz o mapa.
 
+![A ferramenta com um desenho aberto](editor.png)
+
 ## O que podes fazer
 
 - **Escrever o nome uma vez só:** pões "moeda" ao lado de uma, e todas as parecidas ficam moedas.
