@@ -1,0 +1,21 @@
+{
+  "publicar": true,
+  "nome": "Top-Down",
+  "descricao": {
+    "pt": "Faz o teu jogo visto de cima, com salas, pessoas, missões e inimigos, e leva-o pronto a jogar ou para o Godot.",
+    "en": "Make your own top-down game, with rooms, people, quests and enemies, and take it ready to play or to Godot."
+  },
+  "tags": ["extensão", "ferramenta", "jogo", "godot", "web"],
+  "cor": "#a51d8f",
+  "padrao": "xadrez",
+  "letra": "redonda",
+  "capa": "capa.png",
+  "links": [
+    { "texto": { "pt": "Experimentar", "en": "Try it" }, "url": "https://goncalo-floro.github.io/easytp-topdown/" }
+  ],
+  "repositorio": "goncalo-floro/easytp-topdown",
+  "pessoas": [
+    { "github": "goncalo-floro", "papel": { "pt": "Criador", "en": "Creator" } }
+  ],
+  "parte_de": "easy-templates"
+}
