@@ -23,6 +23,13 @@
         "en": "Try it"
       },
       "url": "https://goncalo-floro.github.io/easytp-scribble/"
+    },
+    {
+      "texto": {
+        "pt": "Instalar no Claude",
+        "en": "Install in Claude"
+      },
+      "url": "https://claude.ai/customize/plugins/id/fe051531-e8ee-48fb-8069-2360e717c3d1%40anthropic-plugin-directory?via=directory"
     }
   ],
   "repositorio": "goncalo-floro/easytp-scribble",

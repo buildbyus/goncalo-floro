@@ -19,6 +19,13 @@
         "en": "Try it"
       },
       "url": "https://goncalo-floro.github.io/easytp-showcase/"
+    },
+    {
+      "texto": {
+        "pt": "Instalar no Claude",
+        "en": "Install in Claude"
+      },
+      "url": "https://claude.ai/customize/plugins/id/c15ddbcb-fd3a-4919-8993-a1ba0aa5ac3c%40anthropic-plugin-directory?via=directory"
     }
   ],
   "repositorio": "goncalo-floro/easytp-showcase",
