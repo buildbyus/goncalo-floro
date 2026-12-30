@@ -1,0 +1,37 @@
+{
+  "publicar": true,
+  "nome": "Montra",
+  "descricao": {
+    "pt": "Faz as capas, o vídeo e os textos para mostrares o teu jogo ou site.",
+    "en": "Make the covers, video and texts to show your game or website."
+  },
+  "tags": [
+    "extensão",
+    "ferramenta",
+    "web"
+  ],
+  "cor": "#c8281e",
+  "capa": "capa.png",
+  "links": [
+    {
+      "texto": {
+        "pt": "Experimentar",
+        "en": "Try it"
+      },
+      "url": "https://goncalo-floro.github.io/easytp-showcase/"
+    }
+  ],
+  "repositorio": "goncalo-floro/easytp-showcase",
+  "pessoas": [
+    {
+      "github": "goncalo-floro",
+      "papel": {
+        "pt": "Criador",
+        "en": "Creator"
+      }
+    }
+  ],
+  "parte_de": "easy-templates",
+  "padrao": "riscas",
+  "letra": "redonda"
+}
