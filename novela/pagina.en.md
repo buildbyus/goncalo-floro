@@ -31,4 +31,4 @@ Draw boxes and lines on paper, take a photo, and each box becomes a scene and ea
 
 ## With help from an AI
 
-The whole story fits in one text file. An AI writes it, and one command says what is wrong and how to reach each ending. It is all explained in the repository.
+The whole story fits in one text file. An AI writes it, and one command says what is wrong and how to reach each ending. It is all explained in the repository. In Claude, install the [plugin](https://claude.ai/customize/plugins/id/d8079d1e-c0a3-44eb-84f6-733afae31953%40anthropic-plugin-directory?via=directory) and ask for it in a chat.

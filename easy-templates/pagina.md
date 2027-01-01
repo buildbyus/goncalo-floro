@@ -16,7 +16,7 @@ Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito
 
 ## No Claude
 
-Dizes o que queres fazer, e o Claude escolhe a ferramenta e escreve o ficheiro dela. Nos plugins do Claude, em **Add > Add marketplace**, escreve `goncalo-floro/easy-templates-tools` e junta o **Easy Templates**.
+Dizes o que queres fazer, e o Claude escolhe a ferramenta e escreve o ficheiro dela. [Instala o plugin](https://claude.ai/customize/plugins/id/3f172d71-ce53-4c08-87a3-f5f084d9b496%40anthropic-plugin-directory?via=directory) e pede em conversa.
 
 ## Também no terminal
 

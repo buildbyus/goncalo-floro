@@ -23,6 +23,13 @@
         "en": "Try it"
       },
       "url": "https://goncalo-floro.github.io/easytp-novel/"
+    },
+    {
+      "texto": {
+        "pt": "Instalar no Claude",
+        "en": "Install in Claude"
+      },
+      "url": "https://claude.ai/customize/plugins/id/d8079d1e-c0a3-44eb-84f6-733afae31953%40anthropic-plugin-directory?via=directory"
     }
   ],
   "repositorio": "goncalo-floro/easytp-novel",

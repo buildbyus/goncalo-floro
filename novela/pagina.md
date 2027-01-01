@@ -31,4 +31,4 @@ Desenhas caixas e linhas num papel, tiras uma fotografia, e cada caixa passa a u
 
 ## Com a ajuda de uma IA
 
-A história inteira cabe num ficheiro de texto. Uma IA escreve-o, e um comando diz o que está mal e como se chega a cada final. Está tudo explicado no repositório.
+A história inteira cabe num ficheiro de texto. Uma IA escreve-o, e um comando diz o que está mal e como se chega a cada final. Está tudo explicado no repositório. No Claude, instala o [plugin](https://claude.ai/customize/plugins/id/d8079d1e-c0a3-44eb-84f6-733afae31953%40anthropic-plugin-directory?via=directory) e pede em conversa.

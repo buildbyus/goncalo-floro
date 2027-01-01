@@ -24,6 +24,13 @@
     },
     {
       "texto": {
+        "pt": "Instalar no Claude",
+        "en": "Install in Claude"
+      },
+      "url": "https://claude.ai/customize/plugins/id/3f172d71-ce53-4c08-87a3-f5f084d9b496%40anthropic-plugin-directory?via=directory"
+    },
+    {
+      "texto": {
         "pt": "Descarregar",
         "en": "Download"
       },
