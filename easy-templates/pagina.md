@@ -14,6 +14,10 @@ Sempre as mesmas pastas de cada vez que começas um projeto? Escolhes um templat
 
 Cada ferramenta tem a sua própria interface e cria um tipo de projeto já feito. Também podes fazer a tua, a partir de um [modelo](https://github.com/goncalo-floro/easytp-tool-template).
 
+## No Claude
+
+Dizes o que queres fazer, e o Claude escolhe a ferramenta e escreve o ficheiro dela. Nos plugins do Claude, em **Add > Add marketplace**, escreve `goncalo-floro/easy-templates-tools` e junta o **Easy Templates**.
+
 ## Também no terminal
 
 O comando `easytp` faz tudo o que a aplicação faz, sem abrir nada. Precisa de Python.

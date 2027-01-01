@@ -14,6 +14,10 @@ The same folders every time you start a project? Pick a template, give it a name
 
 Each tool has its own interface and creates one kind of ready-made project. You can also make your own from a [template](https://github.com/goncalo-floro/easytp-tool-template).
 
+## In Claude
+
+Say what you want to make, and Claude picks the tool and writes its file. In Claude's plugins, under **Add > Add marketplace**, type `goncalo-floro/easy-templates-tools` and add **Easy Templates**.
+
 ## In the terminal too
 
 The `easytp` command does everything the app does, without opening anything. It needs Python.
