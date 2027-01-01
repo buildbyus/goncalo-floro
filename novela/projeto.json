@@ -1,0 +1,39 @@
+{
+  "publicar": true,
+  "nome": "Novela",
+  "descricao": {
+    "pt": "Faz a tua visual novel: personagens com expressões, escolhas que contam, stats e vários finais.",
+    "en": "Make your own visual novel: characters with expressions, choices that matter, stats and several endings."
+  },
+  "tags": [
+    "extensão",
+    "ferramenta",
+    "jogo",
+    "história",
+    "web"
+  ],
+  "cor": "#1e2444",
+  "padrao": "riscas",
+  "letra": "redonda",
+  "capa": "capa.png",
+  "links": [
+    {
+      "texto": {
+        "pt": "Experimentar",
+        "en": "Try it"
+      },
+      "url": "https://goncalo-floro.github.io/easytp-novel/"
+    }
+  ],
+  "repositorio": "goncalo-floro/easytp-novel",
+  "pessoas": [
+    {
+      "github": "goncalo-floro",
+      "papel": {
+        "pt": "Criador",
+        "en": "Creator"
+      }
+    }
+  ],
+  "parte_de": "easy-templates"
+}
